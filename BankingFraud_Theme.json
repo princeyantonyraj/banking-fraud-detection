@@ -1,0 +1,40 @@
+{
+  "name": "BankingFraud",
+  "dataColors": [
+    "#1A3C5E",
+    "#E63946",
+    "#2EC4B6",
+    "#F4A261",
+    "#264653",
+    "#A8DADC",
+    "#457B9D",
+    "#E9C46A"
+  ],
+  "background": "#F0F4F8",
+  "foreground": "#1A3C5E",
+  "tableAccent": "#1A3C5E",
+  "maximum": "#E63946",
+  "minimum": "#2EC4B6",
+  "null": "#A8DADC",
+  "neutral": "#457B9D",
+  "good": "#2EC4B6",
+  "bad": "#E63946",
+  "textClasses": {
+    "callout": {
+      "fontFace": "DIN",
+      "color": "#1A3C5E"
+    },
+    "title": {
+      "fontFace": "Segoe UI",
+      "color": "#1A3C5E"
+    },
+    "header": {
+      "fontFace": "Segoe UI",
+      "color": "#264653"
+    },
+    "label": {
+      "fontFace": "Segoe UI",
+      "color": "#457B9D"
+    }
+  }
+}
